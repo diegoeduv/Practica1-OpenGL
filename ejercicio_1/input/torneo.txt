@@ -1,0 +1,16 @@
+O Grommash 80 60 30
+D Alduin 50 40 90
+T Ugh 70 40 50
+H Potter 40 55 95
+E Shenanigan 60 45 20
+V Nosferatu 65 50 70
+O Shrek 90 30 20
+D Drobot 110 90 100
+T Kendrick 75 35 45
+H Gandalf 50 60 120
+E FrightRider 55 40 15
+V Dracula 70 65 80
+O Orcus 85 55 25
+D Spyro 45 50 85
+T Crusher 80 20 10
+H Merlin 35 60 110

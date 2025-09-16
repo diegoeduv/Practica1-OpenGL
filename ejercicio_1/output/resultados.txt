@@ -1,0 +1,21 @@
+--- Batalla Física ---
+Grommash (Orco) vs Alduin (Dragón)
+Encuentro 1: Grommash gana
+Encuentro 2: Grommash gana
+Encuentro 3: Grommash gana
+Ganador de la batalla: Grommash
+
+--- Batalla Ingenio ---
+Ugh (Troll) vs Eldrin (Hechicero)
+Encuentro 1: Eldrin gana
+Encuentro 2: Eldrin gana
+Encuentro 3: Eldrin gana
+Ganador de la batalla: Eldrin
+
+--- Batalla Espiritual ---
+Skully (Esqueleto) vs Nosferatu (Vampiro)
+Encuentro 1: Nosferatu gana
+Encuentro 2: Skully gana
+Encuentro 3: Nosferatu gana
+Ganador de la batalla: Nosferatu
+

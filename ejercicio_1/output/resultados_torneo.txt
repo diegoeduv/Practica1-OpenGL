@@ -1,0 +1,110 @@
+--- Ronda 1 ---
+--- Batalla Ingenio ---
+Grommash (Orco) vs Alduin (Dragón)
+Encuentro 1: Alduin gana
+Encuentro 2: Alduin gana
+Encuentro 3: Grommash gana
+Ganador de la batalla: Alduin
+
+--- Batalla Ingenio ---
+Ugh (Troll) vs Potter (Hechicero)
+Encuentro 1: Potter gana
+Encuentro 2: Ugh gana
+Encuentro 3: Potter gana
+Ganador de la batalla: Potter
+
+--- Batalla Física ---
+Shenanigan (Esqueleto) vs Nosferatu (Vampiro)
+Encuentro 1: Nosferatu gana
+Encuentro 2: Nosferatu gana
+Encuentro 3: Shenanigan gana
+Ganador de la batalla: Nosferatu
+
+--- Batalla Espiritual ---
+Shrek (Orco) vs Drobot (Dragón)
+Encuentro 1: Drobot gana
+Encuentro 2: Shrek gana
+Encuentro 3: Drobot gana
+Ganador de la batalla: Drobot
+
+--- Batalla Ingenio ---
+Kendrick (Troll) vs Gandalf (Hechicero)
+Encuentro 1: Kendrick gana
+Encuentro 2: Gandalf gana
+Encuentro 3: Gandalf gana
+Ganador de la batalla: Gandalf
+
+--- Batalla Ingenio ---
+FrightRider (Esqueleto) vs Dracula (Vampiro)
+Encuentro 1: Dracula gana
+Encuentro 2: FrightRider gana
+Encuentro 3: Dracula gana
+Ganador de la batalla: Dracula
+
+--- Batalla Física ---
+Orcus (Orco) vs Spyro (Dragón)
+Encuentro 1: Orcus gana
+Encuentro 2: Spyro gana
+Encuentro 3: Spyro gana
+Ganador de la batalla: Spyro
+
+--- Batalla Espiritual ---
+Crusher (Troll) vs Merlin (Hechicero)
+Encuentro 1: Merlin gana
+Encuentro 2: Merlin gana
+Encuentro 3: Crusher gana
+Ganador de la batalla: Merlin
+
+--- Ronda 2 ---
+--- Batalla Física ---
+Alduin (Dragón) vs Potter (Hechicero)
+Encuentro 1: Potter gana
+Encuentro 2: Potter gana
+Encuentro 3: Potter gana
+Ganador de la batalla: Potter
+
+--- Batalla Ingenio ---
+Nosferatu (Vampiro) vs Drobot (Dragón)
+Encuentro 1: Nosferatu gana
+Encuentro 2: Drobot gana
+Encuentro 3: Drobot gana
+Ganador de la batalla: Drobot
+
+--- Batalla Ingenio ---
+Gandalf (Hechicero) vs Dracula (Vampiro)
+Encuentro 1: Dracula gana
+Encuentro 2: Gandalf gana
+Encuentro 3: Gandalf gana
+Ganador de la batalla: Gandalf
+
+--- Batalla Física ---
+Spyro (Dragón) vs Merlin (Hechicero)
+Encuentro 1: Merlin gana
+Encuentro 2: Spyro gana
+Encuentro 3: Merlin gana
+Ganador de la batalla: Merlin
+
+--- Ronda 3 ---
+--- Batalla Ingenio ---
+Potter (Hechicero) vs Drobot (Dragón)
+Encuentro 1: Potter gana
+Encuentro 2: Potter gana
+Encuentro 3: Potter gana
+Ganador de la batalla: Potter
+
+--- Batalla Ingenio ---
+Gandalf (Hechicero) vs Merlin (Hechicero)
+Encuentro 1: Gandalf gana
+Encuentro 2: Gandalf gana
+Encuentro 3: Gandalf gana
+Ganador de la batalla: Gandalf
+
+--- Ronda 4 ---
+--- Batalla Espiritual ---
+Potter (Hechicero) vs Gandalf (Hechicero)
+Encuentro 1: Gandalf gana
+Encuentro 2: Potter gana
+Encuentro 3: Potter gana
+Ganador de la batalla: Potter
+
+Campeón del torneo: Potter (Hechicero)
